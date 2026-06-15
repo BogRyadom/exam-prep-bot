@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: exam-prep-bot
+    runtime: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python start.py"
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        scope: run
+      - key: ANTHROPIC_API_KEY
+        scope: run
+      - key: SUPABASE_URL
+        scope: run
+      - key: SUPABASE_KEY
+        scope: run
+      - key: PORT
+        value: "8000"
+      - key: ENV
+        value: "production"

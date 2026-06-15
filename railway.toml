@@ -1,0 +1,18 @@
+[build]
+builder = "dockerfile"
+
+[deploy]
+startCommand = "python start.py"
+port = 8000
+healthcheckUrl = "http://localhost:8000/api/v1/health"
+healthcheckInterval = 30
+healthcheckTimeout = 10
+restartPolicyMaxRetries = 5
+
+[env]
+PYTHONUNBUFFERED = "1"
+PYTHONDONTWRITEBYTECODE = "1"
+
+[[services]]
+name = "exam-prep-bot"
+type = "python"

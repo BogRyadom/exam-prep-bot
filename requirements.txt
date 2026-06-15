@@ -1,0 +1,7 @@
+python-telegram-bot==21.9
+anthropic==0.48.0
+supabase==2.11.0
+fastapi==0.115.4
+uvicorn==0.30.0
+python-dotenv==1.0.1
+pydantic==2.10.4
